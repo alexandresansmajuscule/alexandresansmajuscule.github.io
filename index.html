@@ -1,0 +1,408 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<meta name="text-scale" content="scale" />
+		<link href="./_app/immutable/entry/start.DFPI3KDN.js" rel="modulepreload">
+		<link href="./_app/immutable/chunks/CuRBlwBO.js" rel="modulepreload">
+		<link href="./_app/immutable/chunks/Dh1qxzjR.js" rel="modulepreload">
+		<link href="./_app/immutable/entry/app.DD1GZM9V.js" rel="modulepreload">
+		<link href="./_app/immutable/chunks/7skWQdpP.js" rel="modulepreload">
+		<link href="./_app/immutable/nodes/0.DN2k8kpW.js" rel="modulepreload">
+		<link href="./_app/immutable/nodes/2.UFkPYk8C.js" rel="modulepreload">
+		<link href="./_app/immutable/chunks/D_0RG3e3.js" rel="modulepreload">
+		<link href="./_app/immutable/chunks/CNbhcnRQ.js" rel="modulepreload">
+		<link href="./_app/immutable/chunks/CYLtqDKN.js" rel="modulepreload">
+		<!--12qhfyh--><link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTMiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgaGVpZ2h0PSIxNyIgaWQ9InNjcmVlbnNob3QtNWRmODVmNTYtZDBhZi04MDU1LTgwMDktMGI0NzNkMmU1ZjQ1IiB2aWV3Qm94PSIwIDAgMTMgMTciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIiBmaWxsPSJub25lIiB2ZXJzaW9uPSIxLjEiPjxzdHlsZT4vKiBsYXRpbi1leHQgKi8KQGZvbnQtZmFjZSB7CiAgZm9udC1mYW1pbHk6ICdTb25zaWUgT25lJzsKICBmb250LXN0eWxlOiBub3JtYWw7CiAgZm9udC13ZWlnaHQ6IDQwMDsKICBmb250LWRpc3BsYXk6IGJsb2NrOwogIHNyYzogdXJsKGh0dHBzOi8vcGVucG90LmlucHQuZnIvaW50ZXJuYWwvZ2ZvbnRzL2ZvbnQvc29uc2llb25lL3YyMi9QYnltRm1QX0VBblBxYkthb2MxOFVWSzIwMmJwLndvZmYyKSBmb3JtYXQoJ3dvZmYyJyk7CiAgdW5pY29kZS1yYW5nZTogVSswMTAwLTAyQkEsIFUrMDJCRC0wMkM1LCBVKzAyQzctMDJDQywgVSswMkNFLTAyRDcsIFUrMDJERC0wMkZGLCBVKzAzMDQsIFUrMDMwOCwgVSswMzI5LCBVKzFEMDAtMURCRiwgVSsxRTAwLTFFOUYsIFUrMUVGMi0xRUZGLCBVKzIwMjAsIFUrMjBBMC0yMEFCLCBVKzIwQUQtMjBDNCwgVSsyMTEzLCBVKzJDNjAtMkM3RiwgVStBNzIwLUE3RkY7Cn0KLyogbGF0aW4gKi8KQGZvbnQtZmFjZSB7CiAgZm9udC1mYW1pbHk6ICdTb25zaWUgT25lJzsKICBmb250LXN0eWxlOiBub3JtYWw7CiAgZm9udC13ZWlnaHQ6IDQwMDsKICBmb250LWRpc3BsYXk6IGJsb2NrOwogIHNyYzogdXJsKGh0dHBzOi8vcGVucG90LmlucHQuZnIvaW50ZXJuYWwvZ2ZvbnRzL2ZvbnQvc29uc2llb25lL3YyMi9QYnltRm1QX0VBblBxYkthb2MxOFVWeTIwdy53b2ZmMikgZm9ybWF0KCd3b2ZmMicpOwogIHVuaWNvZGUtcmFuZ2U6IFUrMDAwMC0wMEZGLCBVKzAxMzEsIFUrMDE1Mi0wMTUzLCBVKzAyQkItMDJCQywgVSswMkM2LCBVKzAyREEsIFUrMDJEQywgVSswMzA0LCBVKzAzMDgsIFUrMDMyOSwgVSsyMDAwLTIwNkYsIFUrMjBBQywgVSsyMTIyLCBVKzIxOTEsIFUrMjE5MywgVSsyMjEyLCBVKzIyMTUsIFUrRkVGRiwgVStGRkZEOwp9Cjwvc3R5bGU+PGcgaWQ9InNoYXBlLTVkZjg1ZjU2LWQwYWYtODA1NS04MDA5LTBiNDczZDJlNWY0NSI+PGcgdHJhbnNmb3JtPSJtYXRyaXgoMS4wMDAwMDAsIDAuMDAwMDAwLCAwLjAwMDAwMCwgMS4wMDAwMDAsIDAuMDAwMDAwLCAwLjAwMDAwMCkiIGNsYXNzPSJ0ZXh0LWNvbnRhaW5lciIgeD0iMCIgeT0iMCIgd2lkdGg9IjEzIiBoZWlnaHQ9IjE3IiByeD0iMCIgcnk9IjAiPjxkZWZzPjxwYXR0ZXJuIHBhdHRlcm5Vbml0cz0ib2JqZWN0Qm91bmRpbmdCb3giIHdpZHRoPSIxMi44NTAwMDYxMDM1MTU2MjUiIGhlaWdodD0iMjAiIGlkPSJmaWxsLTAtcmVuZGVyLTEtMCI+PGc+PHJlY3Qgd2lkdGg9IjEyLjg1MDAwNjEwMzUxNTYyNSIgaGVpZ2h0PSIyMCIgc3R5bGU9ImZpbGw6IHJnYigwLCAwLCAwKTsgZmlsbC1vcGFjaXR5OiAxOyIvPjwvZz48L3BhdHRlcm4+PC9kZWZzPjxnIGNsYXNzPSJmaWxscyIgaWQ9ImZpbGxzLTVkZjg1ZjU2LWQwYWYtODA1NS04MDA5LTBiNDczZDJlNWY0NSI+PHRleHQgeD0iMCIgeT0iMTguMzk5OTkzODk2NDg0Mzc1IiBkb21pbmFudC1iYXNlbGluZT0iaWRlb2dyYXBoaWMiIHRleHRMZW5ndGg9IjEyLjg1MDAwNjEwMzUxNTYyNSIgbGVuZ3RoQWRqdXN0PSJzcGFjaW5nQW5kR2x5cGhzIiBzdHlsZT0idGV4dC10cmFuc2Zvcm06IG5vbmU7IGZvbnQtZmFtaWx5OiAmcXVvdDtTb25zaWUgT25lJnF1b3Q7OyBsZXR0ZXItc3BhY2luZzogbm9ybWFsOyBmb250LXN0eWxlOiBub3JtYWw7IGZvbnQtd2VpZ2h0OiA0MDA7IHdoaXRlLXNwYWNlOiBwcmU7IGZvbnQtc2l6ZTogMTRweDsgdGV4dC1kZWNvcmF0aW9uOiBub25lOyBkaXJlY3Rpb246IGx0cjsgZmlsbDogcmdiKDAsIDAsIDApOyBmaWxsLW9wYWNpdHk6IDE7Ij5BPC90ZXh0PjwvZz48L2c+PC9nPjwvc3ZnPg=="/><!---->
+		<link href="./_app/immutable/assets/0.MgIpD4if.css" rel="stylesheet">
+		<link href="./_app/immutable/assets/Button.CElZiaG0.css" rel="stylesheet">
+		<link href="./_app/immutable/assets/2.Rhy2DBao.css" rel="stylesheet">
+	</head>
+	<body data-sveltekit-preload-data="hover">
+		<div style="display: contents"><!--[--><!--[0--><!--[--><!--[--><div class="menu svelte-1uha8ag"><nav class="svelte-1uha8ag"><!--[-1--><!----><button type="button" aria-disabled="false" class="btn btn-default svelte-1qm7n8t" aria-label="Menu" aria-expanded="false"><!--[-1--><!--]--> <!--[0--><!---->☰<!----><!--]--><!----></button><!----><!--]--></nav></div> <!----><div style="
+		
+		
+		
+		
+		display:flex;
+		
+        
+        
+        flex-direction:row;
+        align-items:stretch;
+        justify-content:center;
+        max-width: 100%;
+        min-width: 0;
+        gap:var(--size-md);
+        flex-wrap:wrap;
+        
+    
+	"><main class="svelte-1uha8ag"><div style="display: flex; justify-content: space-evenly; align-items: center; height:40rem;"><h1>Alexandre Poncin</h1> <img src="/_app/immutable/assets/ok.D5776v3A.jpeg" alt="a head" height="200" style="border-radius: var(--corner-radius);"/></div> <!----><div style="
+		
+		
+		
+		
+		display:flex;
+		
+        
+        
+        flex-direction:row;
+        align-items:center;
+        justify-content:center;
+        max-width: 100%;
+        min-width: 0;
+        gap:var(--size-md);
+        flex-wrap:wrap;
+        height: 30rem;
+    
+	"><h1>Engineering course</h1><!----><!----><!----></div><!----><!----> <!----><div style="
+		
+		
+		
+		
+		display:flex;
+		
+        padding: var(--size-zero);
+        margin: var(--size-zero);
+        flex-direction:column;
+        align-items:flex-start;
+        justify-content:flex-start;
+        max-width: 100%;
+        min-width: 0;
+        gap:var(--size-md);
+        flex-wrap:wrap;
+        text-align: left; padding: 0 0 9rem 8rem; width: 70rem;
+    
+	"><h3>I'm currently studying computer science at Enseeiht.</h3> <p>Here is a table of the skills I have learnt.</p><!----><!----><!----><!----></div><!----><!----> <div class="categories svelte-1uha8ag"><div class="card svelte-1uha8ag"><!--[--><article class="category svelte-1uha8ag"><h2>Languages</h2> <ul class="list svelte-1uha8ag"><!--[--><li><h3>Python</h3></li><li><h3>Java</h3></li><li><h3>C</h3></li><li><h3>HTML / CSS</h3></li><li><h3>JavaScript / TypeScript</h3></li><li><h3>Svelte</h3></li><li><h3>SQL</h3></li><!--]--></ul></article><article class="category svelte-1uha8ag"><h2>Fields</h2> <ul class="list svelte-1uha8ag"><!--[--><li><h3>Systems</h3></li><li><h3>Architecture</h3></li><li><h3>Network</h3></li><!--]--></ul></article><article class="category svelte-1uha8ag"><h2>Tools</h2> <ul class="list svelte-1uha8ag"><!--[--><li><h3>SvelteKit</h3></li><li><h3>PostgreSQL</h3></li><li><h3>Prisma</h3></li><li><h3>GNU/Linux</h3></li><li><h3>Proxmox</h3></li><li><h3>Git</h3></li><!--]--></ul></article><article class="category svelte-1uha8ag"><h2>Soft Skills</h2> <ul class="list svelte-1uha8ag"><!--[--><li><h3>Teamwork</h3></li><li><h3>Adaptability</h3></li><li><h3>Communication</h3></li><!--]--></ul></article><!--]--></div></div> <!----><div style="
+		
+		
+		
+		
+		display:flex;
+		
+        padding: var(--size-zero);
+        margin: var(--size-zero);
+        flex-direction:column;
+        align-items:flex-start;
+        justify-content:flex-start;
+        max-width: 100%;
+        min-width: 0;
+        gap:var(--size-md);
+        flex-wrap:wrap;
+        text-align: left; padding: 9rem 0 9rem 8rem; width: 70rem;
+    
+	"><h2>Projects</h2> <!----><div style="
+		
+		
+		
+		
+		display:flex;
+		
+        
+        
+        flex-direction:row;
+        align-items:stretch;
+        justify-content:flex-start;
+        max-width: 100%;
+        min-width: 0;
+        gap:var(--size-md);
+        flex-wrap:wrap;
+        font-size: 2rem;
+    
+	"><!----><a href="/projects/" aria-disabled="false" class="btn btn-default svelte-1qm7n8t" style="text-decoration: none;"><!--[-1--><!--]--> <!--[0--><!---->This way<!----><!--]--><!----></a><!----><!----><!----><!----></div><!----><!----><!----><!----><!----><!----></div><!----><!----> <!----><div style="
+		
+		
+		
+		
+		display:flex;
+		
+        
+        
+        flex-direction:row;
+        align-items:center;
+        justify-content:center;
+        max-width: 100%;
+        min-width: 0;
+        gap:var(--size-md);
+        flex-wrap:wrap;
+        height: 30rem;
+    
+	"><h1>International mobility</h1><!----><!----><!----></div><!----><!----> <!----><div style="
+		
+		
+		
+		
+		display:flex;
+		
+        padding: var(--size-zero);
+        margin: var(--size-zero);
+        flex-direction:column;
+        align-items:flex-start;
+        justify-content:flex-start;
+        max-width: 100%;
+        min-width: 0;
+        gap:var(--size-md);
+        flex-wrap:wrap;
+        text-align: left; padding: 0 0 9rem 8rem; width: 70rem;
+    
+	"><h2>Canada</h2> <h3>Sherbrooke 2027/2028</h3> <!----><div style="
+		
+		
+		
+		
+		display:flex;
+		
+        padding: var(--size-zero);
+        margin: var(--size-zero);
+        flex-direction:column;
+        align-items:flex-start;
+        justify-content:flex-start;
+        max-width: 100%;
+        min-width: 0;
+        gap:var(--size-md);
+        flex-wrap:wrap;
+        
+    
+	"><p>I will go to Sherbrooke in Quebec for a whole year, 2027 - 2028. I will study computer science in a double diploma with Enseeiht in France. Canada is known for ... and i'm really ... to do this journey.</p> <img src="/_app/immutable/assets/CampusPrincipal_900x600-492114011.11zNByhf.jpg" alt="University of Sherbrooke" width="100%"/><!----><!----><!----><!----></div><!----><!----><!----><!----><!----><!----></div><!----><!----> <!----><div style="
+		
+		
+		
+		
+		display:flex;
+		
+        padding: var(--size-zero);
+        margin: var(--size-zero);
+        flex-direction:column;
+        align-items:flex-start;
+        justify-content:flex-start;
+        max-width: 100%;
+        min-width: 0;
+        gap:var(--size-md);
+        flex-wrap:wrap;
+        text-align: left; padding: 0 0 9rem 8rem; width: 70rem;
+    
+	"><h2>Languages</h2> <h3>English - B2</h3> <h3>German - A2</h3> <h3>French - Native language</h3><!----><!----><!----><!----></div><!----><!----> <!----><div style="
+		
+		
+		
+		
+		display:flex;
+		
+        
+        
+        flex-direction:row;
+        align-items:center;
+        justify-content:center;
+        max-width: 100%;
+        min-width: 0;
+        gap:var(--size-md);
+        flex-wrap:wrap;
+        height: 30rem;
+    
+	"><h1>Sustainability &amp; Civic Engagement</h1><!----><!----><!----></div><!----><!----> <!----><div style="
+		
+		
+		
+		
+		display:flex;
+		
+        padding: var(--size-zero);
+        margin: var(--size-zero);
+        flex-direction:column;
+        align-items:flex-start;
+        justify-content:flex-start;
+        max-width: 100%;
+        min-width: 0;
+        gap:var(--size-md);
+        flex-wrap:wrap;
+        text-align: left; padding: 0 0 9rem 8rem; width: 70rem;;
+    
+	"><h2>Capitole du libre</h2> <h3>“Capitole du libre” is an event dedicated to free software, it has been held annually since 2009 at the ENSEEIHT campus in Toulouse.</h3> <p>I was a volunteer in 2025 and 2026. I helped with the entrance hall, bar and install party. At the install party, we helped participants intall linux on their computer.</p> <!----><div style="
+		
+		
+		
+		
+		display:flex;
+		
+        
+        
+        flex-direction:row;
+        align-items:stretch;
+        justify-content:flex-start;
+        max-width: 100%;
+        min-width: 0;
+        gap:var(--size-md);
+        flex-wrap:wrap;
+        
+    
+	"><img src="/_app/immutable/assets/cdl01.BzYjD1FX.jpg" alt="capitole du libre logo" width="48%"/> <img src="/_app/immutable/assets/cdl02_flou.DT9Dvtts.jpg" alt="quelqu'un au capitole du libre" width="48%"/><!----><!----><!----></div><!----><!----><!----><!----><!----><!----></div><!----><!----> <!----><div style="
+		
+		
+		
+		
+		display:flex;
+		
+        padding: var(--size-zero);
+        margin: var(--size-zero);
+        flex-direction:column;
+        align-items:flex-start;
+        justify-content:flex-start;
+        max-width: 100%;
+        min-width: 0;
+        gap:var(--size-md);
+        flex-wrap:wrap;
+        text-align: left; padding: 0 0 9rem 8rem; width: 70rem;;
+    
+	"><h2>Toulouse Hacking Convention</h2> <h3>THCon is a cybersecurity conference that brings together hobbyists, professionals and researchers in Toulouse, France. It features talks, workshops, CTF and rump sessions on various topics related to hacking and security.</h3> <p>I was a volunteer and helped with the entrance hall and the goodies distribution. (I'm in the middle).</p> <!----><div style="
+		
+		
+		
+		
+		display:flex;
+		
+        
+        
+        flex-direction:row;
+        align-items:stretch;
+        justify-content:flex-start;
+        max-width: 100%;
+        min-width: 0;
+        gap:var(--size-md);
+        flex-wrap:wrap;
+        
+    
+	"><img src="/_app/immutable/assets/thcon.VHdsyMPo.jpg" alt="capitole du libre logo" width="100%"/><!----><!----><!----></div><!----><!----><!----><!----><!----><!----></div><!----><!----> <!----><div style="
+		
+		
+		
+		
+		display:flex;
+		
+        
+        
+        flex-direction:row;
+        align-items:center;
+        justify-content:center;
+        max-width: 100%;
+        min-width: 0;
+        gap:var(--size-md);
+        flex-wrap:wrap;
+        height: 30rem;
+    
+	"><h1>Sport &amp; other activities</h1><!----><!----><!----></div><!----><!----> <!----><div style="
+		
+		
+		
+		
+		display:flex;
+		
+        padding: var(--size-zero);
+        margin: var(--size-zero);
+        flex-direction:column;
+        align-items:flex-start;
+        justify-content:flex-start;
+        max-width: 100%;
+        min-width: 0;
+        gap:var(--size-md);
+        flex-wrap:wrap;
+        text-align: left; padding: 0 0 9rem 8rem; width: 70rem;;
+    
+	"><h2>!mprobables</h2> <h3>I'm part of an improv troupe. We put on shows in Toulouse.</h3> <!----><div style="
+		
+		
+		
+		
+		display:flex;
+		
+        
+        
+        flex-direction:row;
+        align-items:stretch;
+        justify-content:flex-start;
+        max-width: 100%;
+        min-width: 0;
+        gap:var(--size-md);
+        flex-wrap:wrap;
+        
+    
+	"><img src="/_app/immutable/assets/baniere_impro.hApRhJtH.png" alt="capitole du libre logo" width="100%"/><!----><!----><!----></div><!----><!----><!----><!----><!----><!----></div><!----><!----> <!----><div style="
+		
+		
+		
+		
+		display:flex;
+		
+        
+        
+        flex-direction:row;
+        align-items:center;
+        justify-content:center;
+        max-width: 100%;
+        min-width: 0;
+        gap:var(--size-md);
+        flex-wrap:wrap;
+        height: 30rem;
+    
+	"><h1>Career Development</h1><!----><!----><!----></div><!----><!----> <!----><div style="
+		
+		
+		
+		
+		display:flex;
+		
+        padding: var(--size-zero);
+        margin: var(--size-zero);
+        flex-direction:column;
+        align-items:flex-start;
+        justify-content:flex-start;
+        max-width: 100%;
+        min-width: 0;
+        gap:var(--size-md);
+        flex-wrap:wrap;
+        text-align: left; padding: 0 0 9rem 8rem; width: 70rem;;
+    
+	"><h2>Contacts</h2> <!----><div style="
+		
+		
+		
+		
+		display:flex;
+		
+        
+        
+        flex-direction:row;
+        align-items:stretch;
+        justify-content:flex-start;
+        max-width: 100%;
+        min-width: 0;
+        gap:var(--size-md);
+        flex-wrap:wrap;
+        font-size: 2rem;
+    
+	"><!----><a href="/_app/immutable/assets/cv_english.BXpWNeu7.pdf" aria-disabled="false" class="btn btn-default svelte-1qm7n8t" target="_blank" style="text-decoration: none;"><!--[-1--><!--]--> <!--[0--><!---->CV (english)<!----><!--]--><!----></a><!----><!----> <!----><a href="/_app/immutable/assets/cv.cRcnKU7T.pdf" aria-disabled="false" class="btn btn-default svelte-1qm7n8t" target="_blank" style="text-decoration: none;"><!--[-1--><!--]--> <!--[0--><!---->CV (french)<!----><!--]--><!----></a><!----><!----> <!----><a href="https://fr.linkedin.com/in/alexandre-poncin-159450387" aria-disabled="false" class="btn btn-default svelte-1qm7n8t" target="_blank" style="text-decoration: none;"><!--[-1--><!--]--> <!--[0--><!---->Linkedin<!----><!--]--><!----></a><!----><!----><!----><!----><!----></div><!----><!----><!----><!----><!----><!----></div><!----><!----></main><!----><!----><!----></div><!----><!----><!--]--><!----><!--]--><!--]--> <!--[-1--><!--]--><!--]-->
+			
+			<script>
+				{
+					__sveltekit_r4v8l8 = {
+						base: new URL(".", location).pathname.slice(0, -1)
+					};
+
+					const element = document.currentScript.parentElement;
+
+					Promise.all([
+						import("./_app/immutable/entry/start.DFPI3KDN.js"),
+						import("./_app/immutable/entry/app.DD1GZM9V.js")
+					]).then(([kit, app]) => {
+						kit.start(app, element, {
+							node_ids: [0, 2],
+							data: [null,null],
+							form: null,
+							error: null
+						});
+					});
+				}
+			</script>
+		</div>
+	</body>
+</html>

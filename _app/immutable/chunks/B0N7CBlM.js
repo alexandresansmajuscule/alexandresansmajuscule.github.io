@@ -1,0 +1,1 @@
+var e=new URL(`../assets/screen.ulNHMRhp.png`,import.meta.url).href;export{e as t};
